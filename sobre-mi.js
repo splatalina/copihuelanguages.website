@@ -31,4 +31,8 @@ function cambiaIdioma (idioma){
   navHomeElement.innerhtml=textos.navHome;
 }
 
+const params = new URLSearchParams(window.location.search);
+const idioma = params.get(lang);
+
+cambiarIdioma(idioma||'es');
 
