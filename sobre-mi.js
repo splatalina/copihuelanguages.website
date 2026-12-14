@@ -1,7 +1,7 @@
 
 const profesionesElement = document.getElementById("profesiones");
 const experienciaElement = document.getElementById("experiencia");
-const navHomeElement = document.getElementBiId("nav-home");
+const navHomeElement = document.getElementById("nav-home");
 const traducciones = {
    es: {
        profesiones: "Intérprete<br>Traductora<br>Trabajadora de justicia del lenguaje",
@@ -24,15 +24,15 @@ const traducciones = {
       },
     };
 
-function cambiaIdioma (idioma){
+function cambiarIdioma (idioma){
   const textos = traducciones[idioma];
-  profesionesElement.innerhtml=textos.professiones;
-  experienciaElement.innerhtml=textos.experiencia;
-  navHomeElement.innerhtml=textos.navHome;
+  profesionesElement.innerHTML=textos.profesiones;
+  experienciaElement.innerHTML=textos.experiencia;
+  navHomeElement.innerHTML=textos.navHome;
 }
 
 const params = new URLSearchParams(window.location.search);
-const idioma = params.get(lang);
+const idioma = params.get("lang");
 
 cambiarIdioma(idioma||'es');
 
