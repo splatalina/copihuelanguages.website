@@ -2,6 +2,7 @@
 const profesionesElement = document.getElementById("profesiones");
 const experienciaElement = document.getElementById("experiencia");
 const navHomeElement = document.getElementById("nav-home");
+const botonIdiomaElement = document.getElementById("boton-idioma");
 const traducciones = {
    es: {
        profesiones: "Intérprete<br>Traductora<br>Trabajadora de justicia del lenguaje",
@@ -11,7 +12,8 @@ const traducciones = {
             reuniones organizacionales, seminarios web, marchas,
             servicios religiosos, consultas legales, presentaciones,
             talleres y más.`,
-       navHome: "Inicio"
+       navHome: "Inicio",
+      botonidioma: "English"
         },
     en: {
         profesiones: "Interpreter<br>Translator<br>Language Justice Worker",
@@ -21,6 +23,7 @@ const traducciones = {
             organizational meetings, webinars, marches, religious services,
             legal consultations, presentations, workshops, and more.`,
             navHome: "Home",
+          botonidioma: "Español"
       },
     };
 
@@ -29,6 +32,7 @@ function cambiarIdioma (idioma){
   profesionesElement.innerHTML=textos.profesiones;
   experienciaElement.innerHTML=textos.experiencia;
   navHomeElement.innerHTML=textos.navHome;
+  botonIdiomaElement.textcontent=textos.botonidioma
 }
 
 const params = new URLSearchParams(window.location.search);
