@@ -32,7 +32,7 @@ function cambiarIdioma (idioma){
   profesionesElement.innerHTML=textos.profesiones;
   experienciaElement.innerHTML=textos.experiencia;
   navHomeElement.innerHTML=textos.navHome;
-  botonIdiomaElement.textcontent=textos.botonidioma
+  botonIdiomaElement.textContent=textos.botonidioma
 }
 
 const params = new URLSearchParams(window.location.search);
