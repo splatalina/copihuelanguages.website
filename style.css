@@ -17,7 +17,7 @@
     color: var(--accent);
 }
 
-a {
+a, .nav button {
     color: var(--link);
     text-decoration: none;
 }
@@ -26,3 +26,12 @@ a:hover {
     text-decoration: none;
     border-bottom: 1px solid var(--accent);
 }
+
+.nav button {
+    background: none;
+    border: none;
+    padding: 0;
+    font: inherit;
+    cursor: pointer;
+}
+    
