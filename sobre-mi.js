@@ -3,16 +3,7 @@ const profesionesElement = document.getElementById("profesiones");
 const experienciaElement = document.getElementById("experiencia");
 const navHomeElement = document.getElementBiId("nav-home");
 const traducciones = {
-  en: {
-        profesiones: "Interpreter<br>Translator<br>Language Justice Worker",
-        experiencia: ` Simultaneous and consecutive, virtual and in-person interpreting.
-            Nearly 10 years of experience interpreting for conferences,
-            legal hearings, medical appointments, academic meetings,
-            organizational meetings, webinars, marches, religious services,
-            legal consultations, presentations, workshops, and more.`,
-            navHome: "Home",
-      },
- es: {
+   es: {
        profesiones: "Intérprete<br>Traductora<br>Trabajadora de justicia del lenguaje",
        experiencia: `Interpretación simultánea y consecutiva, virtual y presencial.
             Casi 10 años de experiencia interpretando en conferencias,
@@ -21,5 +12,23 @@ const traducciones = {
             servicios religiosos, consultas legales, presentaciones,
             talleres y más.`,
        navHome: "Inicio"
-        }
+        },
+    en: {
+        profesiones: "Interpreter<br>Translator<br>Language Justice Worker",
+        experiencia: ` Simultaneous and consecutive, virtual and in-person interpreting.
+            Nearly 10 years of experience interpreting for conferences,
+            legal hearings, medical appointments, academic meetings,
+            organizational meetings, webinars, marches, religious services,
+            legal consultations, presentations, workshops, and more.`,
+            navHome: "Home",
+      },
     };
+
+function cambiaIdioma (idioma){
+  const textos = traducciones[idioma];
+  profesionesElement.innerhtml=textos.professiones;
+  experienciaElement.innerhtml=textos.experiencia;
+  navHomeElement.innerhtml=textos.navHome;
+}
+
+
