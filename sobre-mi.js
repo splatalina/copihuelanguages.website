@@ -40,3 +40,17 @@ const idioma = params.get("lang");
 
 cambiarIdioma(idioma||'es');
 
+function alternarIdioma (){
+
+const params = new URLSearchParams(window.location.search);
+const idioma = params.get("lang") || "es";
+const nuevoIdioma = idioma === "es" ? "en" : "es";
+params.set("lang", nuevoIdioma);
+
+window.location.search = params.toString();
+}
+
+   
+
+
+
